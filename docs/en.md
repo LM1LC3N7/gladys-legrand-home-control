@@ -116,3 +116,5 @@ asks it to. With several homes or many commands, a longer interval is safer.
 The integration only talks to `api.netatmo.com`, with your own Netatmo app.
 The client secret and the tokens are stored by Gladys and never appear in the
 logs. Nothing goes through Gladys Plus.
+
+Legrand and its logo are trademarks of Legrand Group. Netatmo and Bubendorff are trademarks of their respective owners. This integration is unofficial and is not affiliated with, endorsed or sponsored by Legrand, Netatmo or Bubendorff.

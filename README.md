@@ -99,3 +99,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 Apache-2.0 (see [LICENSE](LICENSE)); third-party notices in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Legrand and its logo are trademarks of Legrand Group. Netatmo and Bubendorff are trademarks of their respective owners. This integration is unofficial and is not affiliated with, endorsed or sponsored by Legrand, Netatmo or Bubendorff.

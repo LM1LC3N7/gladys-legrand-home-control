@@ -126,3 +126,5 @@ un intervalle plus long est plus sûr.
 L'intégration ne parle qu'à `api.netatmo.com`, avec votre propre application
 Netatmo. Le client secret et les jetons sont conservés par Gladys et
 n'apparaissent jamais dans les logs. Rien ne passe par Gladys Plus.
+
+Legrand et son logo sont des marques de Legrand Group. Netatmo et Bubendorff sont des marques de leurs titulaires respectifs. Cette intégration est non officielle, sans lien avec Legrand, Netatmo ni Bubendorff, ni approuvée par eux.

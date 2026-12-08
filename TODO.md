@@ -136,3 +136,4 @@ up to date at the end of every milestone.
   is sent at creation.
 - A refused refresh token stops every request until the user connects again
   or changes the app credentials. A changed client ID wipes the stored tokens.
+- 2026-12-08 — Logo: permitted; header logo of https://www.legrand.com/en (/themes/custom/legrand/images/logo.png); https://www.legrand.com/en/terms-use only has a general clause on website content (non-commercial use allowed), no brand kit found; holder read there: Legrand Group (site published by Legrand SA); Netatmo and Bubendorff holders not read (their respective owners).
